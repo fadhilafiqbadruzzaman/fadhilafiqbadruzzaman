@@ -21,7 +21,7 @@
 
 ## 👋 About Me
 
-I'm **Fadhil Afiq Badruzzaman**, a student at **Universitas Esa Unggul** based in **Citra Raya, Tangerang, Banten** 🇮🇩. I love turning ideas into working software: web apps, mobile apps, desktop apps, bots, and even graphics programs.
+Haii Saya **Fadhil Afiq Badruzzaman**, Mahasiswa **Universitas Esa Unggul** based in **Citra Raya, Tangerang, Banten** 🇮🇩. I love turning ideas into working software: web apps, mobile apps, desktop apps, bots, and even graphics programs.
 
 - 🌐 Web: Laravel + Filament dashboards, React + Node.js apps
 - 📱 Mobile: Flutter apps (Masjid app, practicum projects)
